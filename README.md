@@ -4,10 +4,37 @@ Python client for the [Cloudflare D1 REST API](https://developers.cloudflare.com
 
 ## Installation
 
+### From GitHub (recommended)
+
 ```bash
-uv sync
-# or
-pip install -e .
+# uv — add as a dependency to your project
+uv add git+https://github.com/elmissouri16/py-d1
+
+# pip
+pip install git+https://github.com/elmissouri16/py-d1
+```
+
+Or pin a specific version/tag:
+
+```bash
+uv add git+https://github.com/elmissouri16/py-d1@v0.1.0
+```
+
+In your `pyproject.toml`:
+
+```toml
+dependencies = [
+    "py-d1 @ git+https://github.com/elmissouri16/py-d1",
+]
+```
+
+### Local development
+
+```bash
+git clone https://github.com/elmissouri16/py-d1
+cd py-d1
+uv sync --all-extras     # install with dev deps
+uv run pytest -v         # run tests
 ```
 
 ## Quick Start
